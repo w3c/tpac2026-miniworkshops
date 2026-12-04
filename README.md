@@ -9,7 +9,7 @@ All proposals for these mini-workshops are to be submitted to, by ~~30 September
 
 ## AI and Society
 
-This mini-workshop will explore the positive and negative impacts of Generative AI on society and its intersection with W3C's Ethical Web Principles and Vision. TPAC Attendees are encouraged to submit proposals for discussion topics such as sustainability, the open web, discoverability, inclusion, bias, neighborhoods, accessibility, epistemic injustice, UI, translations, threat modeling, and co-browsing experiences. **We are no longer accepting proposals.**
+This mini-workshop will explore the positive and negative impacts of Generative AI on society and its intersection with W3C's Ethical Web Principles and Vision. TPAC Attendees are encouraged to submit proposals for discussion topics such as sustainability, the open web, discoverability, inclusion, bias, neighborhoods, accessibility, epistemic injustice, UI, translations, threat modeling, and co-browsing experiences. **We are no longer accepting proposals.** See workshop [report](https://www.w3.org/2026/12/ai-and-society-workshop-report.html) and [minutes](https://www.w3.org/2026/10/28-AIandSociety-minutes.html).
 
 ## Age Assurance
 
